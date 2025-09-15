@@ -1,0 +1,85 @@
+{
+  "products": [
+    {
+      "name": "Fat Cakes ",
+      "description": "fats",
+      "category": "fatty",
+      "price": 1,
+      "quantity": 47,
+      "id": 1758073990792
+    },
+    {
+      "name": "Boiled Eggs ",
+      "description": "fats free",
+      "category": "protein",
+      "price": "3",
+      "quantity": 63,
+      "id": 1758074496563
+    },
+    {
+      "name": "Russian ",
+      "description": "Fats and Protein",
+      "category": "Meaty",
+      "price": "5",
+      "quantity": 76,
+      "id": 1758078211729
+    }
+  ],
+  "customers": [
+    {
+      "name": "motho",
+      "email": "motho@gmail.com",
+      "id": 1757307168755
+    },
+    {
+      "name": "Monyau",
+      "email": "raba@gmail.com",
+      "id": 1758051929541
+    }
+  ],
+  "sales": [
+    {
+      "id": 1757443569792,
+      "productId": 1756691064923,
+      "productName": "carrots",
+      "quantity": 100,
+      "customerId": 1757307168755,
+      "customerName": "motho",
+      "date": "09/09/2025"
+    },
+    {
+      "id": 1757472547810,
+      "productId": 1757300613501,
+      "productName": "livers",
+      "quantity": 10,
+      "customerId": 1757307168755,
+      "customerName": "motho",
+      "date": "09/09/2025"
+    },
+    {
+      "id": 1757475183839,
+      "productId": 1756667307923,
+      "productName": "meat",
+      "quantity": 8,
+      "customerId": 1757307168755,
+      "customerName": "motho",
+      "date": "09/09/2025"
+    },
+    {
+      "customer": "Monyau",
+      "productId": 1758073990792,
+      "productName": "Fat Cakes ",
+      "quantity": 5,
+      "date": "2025-09-17T01:53:49.771Z",
+      "id": 1758074029793
+    },
+    {
+      "customer": "JOS",
+      "productId": 1758074496563,
+      "productName": "Boiled Eggs ",
+      "quantity": 5,
+      "date": "2025-09-17T02:02:16.740Z",
+      "id": 1758074536756
+    }
+  ]
+}
